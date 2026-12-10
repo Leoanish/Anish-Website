@@ -7,16 +7,6 @@
   "i10_index": 1,
   "publications": [
     {
-      "title": "Comparative Evaluation of Kriging Models and Variogram Structures for Daily Climate Interpolation across Georgia, United States (2010–2024)",
-      "authors": "A Bhattarai, K Poudel, A Jakhar, AK Dhaliwal, LM Bastos",
-      "venue": "CANVAS 2026, 2026",
-      "year": 2026,
-      "cited_by": 0,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NixJyg0AAAAJ&pagesize=100&citation_for_view=NixJyg0AAAAJ:4TOpqqG69KYC",
-      "type": "presentation",
-      "role": "lead"
-    },
-    {
       "title": "CottonVaRx: A cotton variety recommender dashboard use case from Georgia, USA",
       "authors": "GJ Scarpin, LC Hand, PM Roberts, A Bhattarai, LM Bastos",
       "venue": "European Journal of Agronomy 177, 128090, 2026",
@@ -25,16 +15,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NixJyg0AAAAJ&pagesize=100&citation_for_view=NixJyg0AAAAJ:ULOm3_A8WrAC",
       "type": "journal",
       "role": "co-author"
-    },
-    {
-      "title": "Geosampler: A Comprehensive Geospatial Data Acquisition and Sampling Dashboard",
-      "authors": "A Bhattarai, K Poudel, A Jakhar, AK Dhaliwal, LM Bastos",
-      "venue": "CANVAS 2026, 2026",
-      "year": 2026,
-      "cited_by": 0,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NixJyg0AAAAJ&pagesize=100&citation_for_view=NixJyg0AAAAJ:M3ejUd6NZC8C",
-      "type": "presentation",
-      "role": "lead"
     },
     {
       "title": "Peanut yield and grade prediction in Georgia, USA: Integrating management, climate, and remote sensing data with explainable AI",
@@ -267,11 +247,11 @@
       "role": "co-author"
     }
   ],
-  "publication_count": 26,
+  "publication_count": 24,
   "journal_count": 7,
-  "presentation_count": 15,
+  "presentation_count": 13,
   "lead_journal": 2,
-  "lead_presentation": 8,
+  "lead_presentation": 6,
   "profile_url": "https://scholar.google.com/citations?user=NixJyg0AAAAJ&hl=en",
-  "updated": "2026-11-18"
+  "updated": "2026-12-10"
 }

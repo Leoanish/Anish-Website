@@ -112,14 +112,12 @@ Frequent co-authors: Leonardo M. Bastos, Gonzalo J. Scarpin, Lavesta C. Hand, Jo
    - Cite this paper: Poudel, K., Timilsina, R. H., & Bhattarai, A. (2021). Effect of crop establishment methods on yield of spring rice at Khairahani, Chitwan, Nepal. Big Data in Agriculture, 3(1), 6–11. https://doi.org/10.26480/bda.01.2021.06.11
 
 <!-- scholar:start -->
-## Citation metrics (from Google Scholar, updated 2026-11-18)
+## Citation metrics (from Google Scholar, updated 2026-12-10)
 - Total citations: 39 (since 2021: 39); h-index 4; i10-index 1.
-- On the profile: 7 journal articles, 15 conference presentations, 26 items in total. Google Scholar profile: https://scholar.google.com/citations?user=NixJyg0AAAAJ&hl=en
-- Role: lead (first) author on 2 journal articles and 8 conference presentations; co-author on 5 journal articles and 7 presentations.
+- On the profile: 7 journal articles, 13 conference presentations, 24 items in total. Google Scholar profile: https://scholar.google.com/citations?user=NixJyg0AAAAJ&hl=en
+- Role: lead (first) author on 2 journal articles and 6 conference presentations; co-author on 5 journal articles and 7 presentations.
 - Citations per publication:
-  - [presentation, lead author] Comparative Evaluation of Kriging Models and Variogram Structures for Daily Climate Interpolation across Georgia, United States (2010–2024) (CANVAS 2026, 2026, 2026; authors: A Bhattarai, K Poudel, A Jakhar, AK Dhaliwal, LM Bastos): cited 0 times
   - [journal, co-author] CottonVaRx: A cotton variety recommender dashboard use case from Georgia, USA (European Journal of Agronomy 177, 128090, 2026, 2026; authors: GJ Scarpin, LC Hand, PM Roberts, A Bhattarai, LM Bastos): cited 1 times
-  - [presentation, lead author] Geosampler: A Comprehensive Geospatial Data Acquisition and Sampling Dashboard (CANVAS 2026, 2026, 2026; authors: A Bhattarai, K Poudel, A Jakhar, AK Dhaliwal, LM Bastos): cited 0 times
   - [journal, co-author] Peanut yield and grade prediction in Georgia, USA: Integrating management, climate, and remote sensing data with explainable AI (Computers and Electronics in Agriculture 241, 111270, 2026, 2026; authors: GJ Scarpin, SB Studstill, WS Monfort, RS Tubbs, C Pilon, A Jakhar, ...): cited 4 times
   - [presentation, co-author] Assessing Sensor-Based Variable Rate Nitrogen Recommendation from Proximal, Drone, and Satellite Platforms Under Variable Pre-Plant Nitrogen Strategies in Corn (CANVAS 2025, 2025, 2025; authors: A Jakhar, A Bhattarai, K Poudel, AK Dhaliwal, G Scarpin, LM Bastos): cited 0 times
   - [presentation, lead author] Blending Agronomy with Technology: Data-Driven Decision for Nitrogen Management in Cotton (CANVAS 2025, 2025, 2025; authors: A Bhattarai, G Scarpin, A Jakhar, K Poudel, AK Dhaliwal, WM Porter, ...): cited 0 times
